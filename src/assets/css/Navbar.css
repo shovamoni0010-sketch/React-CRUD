@@ -1,0 +1,41 @@
+
+:root {
+  --primary-color: #FFD24F;
+  --secondary-color: #D4AEFF;
+  --exclusion-color: #F6F0E0;
+  --black900: #090F1F;
+  --black800: #36373A;
+  --black700: #414141;
+  --gray600: #6c6c6f;
+  --white400: #BFC4C5;
+  --white200: #EFE8F7;
+  --white: #ffffff;
+}
+
+.navbar {
+  width: 100%;
+  background-color: var(--white);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 40px;
+}
+
+.contact-us-button {
+  padding: 12px 24px;
+  border: var(--gray600) 1px solid;
+  background-color: var(--primary-color);
+  color: var(--black900);
+  font-size: 16px;
+  cursor: pointer;
+}
